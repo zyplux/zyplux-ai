@@ -4,6 +4,12 @@
   "main": "@tanstack/react-start/server-entry",
   "compatibility_date": "2026-06-01",
   "compatibility_flags": ["nodejs_compat"],
+  "observability": {
+    "enabled": true,
+    "redact_query_string": true,
+    "logs": { "enabled": true, "head_sampling_rate": 1 },
+    "traces": { "enabled": true, "head_sampling_rate": 0.05 },
+  },
   "routes": [
     { "pattern": "zyplux.ai", "custom_domain": true },
     { "pattern": "www.zyplux.ai", "custom_domain": true },
