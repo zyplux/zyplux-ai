@@ -12,6 +12,7 @@
     "dev": "pnpm --filter @zyplux/web dev",
     "build": "pnpm -r run build",
     "typecheck": "tsc -b",
+    "lint:workflows": "actionlint -shellcheck 'uv run --no-sync shellcheck' -pyflakes 'uv run --no-sync pyflakes'",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "format": "prettier --write .",
@@ -21,6 +22,7 @@
     "cz": "node scripts/run-cz.ts"
   },
   "devDependencies": {
+    "@kjanat/actionlint": "catalog:",
     "@zyplux/cz": "catalog:",
     "@zyplux/eslint-config": "catalog:",
     "@zyplux/tsconfig": "workspace:*",

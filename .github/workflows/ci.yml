@@ -21,6 +21,7 @@ jobs:
           fetch-depth: 0
       - uses: zyplux/zyplux/apps/action-setup-pm@setup-pm-v1
       - run: pnpm --filter @zyplux/web run deploy --dry-run
+      - run: pnpm run lint:workflows
       - run: pnpm run knip
       - run: pnpm run knip --config knip.prod.json
       - run: pnpm run typecheck

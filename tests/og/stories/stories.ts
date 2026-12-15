@@ -3,7 +3,7 @@ import { createElement } from 'react';
 import { expect } from 'vitest';
 import { test as base } from 'vitest';
 
-const PNG_SIGNATURE = Uint8Array.from('\u{89}PNG\r\n\u{1A}\n', character => character.codePointAt(0) ?? 0);
+const PNG_SIGNATURE = Uint8Array.fromHex('89504e470d0a1a0a');
 const PNG_WIDTH_OFFSET = 16;
 const PNG_DATA_URI_PREFIX = 'data:image/png;base64,';
 
