@@ -19,10 +19,11 @@ catalog:
   '@types/react': ^19.2.17
   '@types/react-dom': ^19.2.3
   '@vitejs/plugin-react': ^6.0.3
-  '@zyplux/cz': ^0.16.0
-  '@zyplux/eslint-config': ^0.12.3
+  '@kjanat/actionlint': ^1.17.1
+  '@zyplux/cz': ^1.1.1
+  '@zyplux/eslint-config': ^0.12.9
   cva: ^1.0.0-beta.12
-  eslint: ^10.6.0
+  eslint: ^10.17.0
   eslint-plugin-mdx: ^3.8.1
   jiti: ^2.7.0
   knip: ^6.24.0

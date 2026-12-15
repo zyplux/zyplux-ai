@@ -32,6 +32,7 @@ typecheck:
 
 # Lint and format both workspaces with autofix, then verify org invariants with cerberus.
 lint:
+    pnpm run lint:workflows
     pnpm run lint:fix
     pnpm run format
     uv run rumdl check --fix
