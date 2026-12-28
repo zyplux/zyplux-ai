@@ -7,7 +7,7 @@
     },
     "types": ["node", "react", "react-dom", "mdx"]
   },
-  "include": ["src", "mdx", "og", "ui", "web", "../apps/web/src/mdx.d.ts"],
+  "include": ["src", "mdx", "og", "ui", "web", "../apps/web/src/mdx.d.ts", "../apps/web/src/insights-frontmatter.d.ts"],
   "references": [
     {
       "path": "../packages/mdx/tsconfig.json"
@@ -19,7 +19,7 @@
       "path": "../packages/ui/tsconfig.json"
     },
     {
-      "path": "../apps/web/tsconfig.json"
+      "path": "../apps/web/tsconfig.node.json"
     }
   ]
 }

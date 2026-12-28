@@ -1,3 +1,6 @@
+import '@/web/happydom';
+
+import { waitFor } from '@testing-library/react';
 import { test as base, vi } from 'vitest';
 
 import type { Harness } from '@/stories/harness';
@@ -16,9 +19,9 @@ import { seoHarness } from '@/web/seo-harness';
 const expectPageShows = async (path: string, copies: string[]) => {
   const scene = await routerHarness(path).open();
   try {
-    for (const copy of copies) {
-      scene.assert.shows(copy);
-    }
+    await waitFor(() => {
+      for (const copy of copies) scene.assert.shows(copy);
+    });
   } finally {
     scene.dispose();
   }

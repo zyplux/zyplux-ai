@@ -20,8 +20,8 @@ catalog:
   '@types/react-dom': ^19.3.0
   '@vitejs/plugin-react': ^6.4.0
   '@kjanat/actionlint': ^1.17.1
-  '@zyplux/cz': ^1.1.1
-  '@zyplux/eslint-config': ^0.12.9
+  '@zyplux/cz': ^1.2.0
+  '@zyplux/eslint-config': ^0.12.10
   '@zyplux/tsconfig': ^0.3.4
   cva: ^1.0.0-beta.12
   eslint: ^10.17.0
@@ -40,6 +40,7 @@ catalog:
   remark-mdx-frontmatter: ^6.0.0
   remark-preset-lint-recommended: ^7.0.1
   satori: ^0.67.1
+  skills: 1.7.4
   tailwind-merge: ^3.7.3
   tailwindcss: ^4.3.5
   typescript: ^6.0.3

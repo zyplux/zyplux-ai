@@ -1,5 +1,6 @@
 import mdx from '@mdx-js/rollup';
 import react from '@vitejs/plugin-react';
+import { loadCoverageFiles } from '@zyplux/cz/coverage-files';
 import { MDX_OPTIONS } from '@zyplux/mdx';
 import { insightsFrontmatterPlugin } from '@zyplux/web/insights-frontmatter-plugin';
 import { defineConfig } from 'vitest/config';
@@ -17,11 +18,11 @@ export default defineConfig({
   test: {
     coverage: {
       enabled: true,
+      include: await loadCoverageFiles(import.meta.dirname),
       provider: 'istanbul',
       reportsDirectory: 'coverage',
       thresholds: { branches: 90, functions: 90, lines: 90, statements: 90 },
     },
     include: ['tests/**/*.test.ts'],
-    setupFiles: ['./tests/src/web/happydom.ts'],
   },
 });
