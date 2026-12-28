@@ -7,8 +7,9 @@
     "node": ">=26",
     "pnpm": ">=12 <13"
   },
-  "packageManager": "pnpm@12.16.1",
+  "packageManager": "pnpm@12.31.0",
   "scripts": {
+    "prepare": "test ! -e .git || lefthook install",
     "dev": "pnpm --filter @zyplux/web dev",
     "build": "pnpm -r run build",
     "typecheck": "tsc -b",
@@ -23,30 +24,31 @@
   },
   "devDependencies": {
     "@kjanat/actionlint": "catalog:",
+    "@mdx-js/rollup": "catalog:",
+    "@types/node": "catalog:",
+    "@vitejs/plugin-react": "catalog:",
+    "@vitest/coverage-istanbul": "catalog:",
     "@zyplux/cz": "catalog:",
     "@zyplux/eslint-config": "catalog:",
-    "@zyplux/tsconfig": "workspace:*",
+    "@zyplux/mdx": "workspace:*",
+    "@zyplux/tsconfig": "catalog:",
+    "@zyplux/web": "workspace:*",
     "eslint": "catalog:",
     "eslint-plugin-mdx": "catalog:",
     "jiti": "catalog:",
     "knip": "catalog:",
+    "lefthook": "catalog:",
     "prettier": "catalog:",
-    "typescript": "catalog:",
-    "@types/node": "catalog:",
-    "@vitest/coverage-istanbul": "catalog:",
-    "vitest": "catalog:",
-    "@mdx-js/rollup": "catalog:",
-    "@vitejs/plugin-react": "catalog:",
-    "vite": "catalog:",
-    "@zyplux/mdx": "workspace:*",
-    "@zyplux/web": "workspace:*",
     "remark-preset-lint-recommended": "catalog:",
-    "unified": "catalog:"
+    "typescript": "catalog:",
+    "unified": "catalog:",
+    "vite": "catalog:",
+    "vitest": "catalog:"
   },
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": "26.13.0",
+      "version": "26.15.1",
       "onFail": "download"
     }
   }

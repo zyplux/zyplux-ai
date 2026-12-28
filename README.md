@@ -12,6 +12,8 @@
 just install
 ```
 
+Run `./just <recipe>` to keep prompts interactive and save the latest run to `logs/just.log`.
+
 ## Development
 
 ```bash
@@ -26,7 +28,7 @@ Starts the Vite dev server on port 5173.
 just check
 ```
 
-Runs install, knip, typecheck, lint, and test with autofix throughout.
+Runs installation, Cerberus smoke checks, Knip, typechecking, linting, Vitest and the full Cerberus checks.
 
 ## Build and Deploy
 
@@ -43,7 +45,7 @@ Builds `apps/web/dist` and deploys it to Cloudflare via wrangler.
 | -------------------------- | ----------------------------------------------------------------------- |
 | `just knip`                | Check unused files, dependencies, and exports in both dependency scans. |
 | `just typecheck`           | Check all TypeScript projects.                                          |
-| `just lint`                | Autofix lint, formatting, and shared repository rules.                  |
+| `just lint`                | Autofix lint and formatting.                                            |
 | `just test`                | Run Vitest with coverage; add a name to filter tests.                   |
 | `just upgrade`             | Upgrade dependencies and toolchains through shared CZ tooling.          |
 | `just upgrade-interactive` | Select JavaScript and toolchain upgrades interactively.                 |

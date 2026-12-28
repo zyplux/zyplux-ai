@@ -1,0 +1,13 @@
+diff --git a/dist/ConfigurationChief.js b/dist/ConfigurationChief.js
+index d36fbb936e57c788c28fb3f055dd4a3ff623d0b9..90a3884d0651229de974f410e7a54700038d447a 100644
+--- a/dist/ConfigurationChief.js
++++ b/dist/ConfigurationChief.js
+@@ -443,7 +443,7 @@ export class ConfigurationChief {
+         let workspace;
+         for (let end = filePath.lastIndexOf('/'); end > 0; end = filePath.lastIndexOf('/', end - 1)) {
+             const dir = filePath.slice(0, end);
+-            if (this.workspaceGraph.has(dir)) {
++            if (this.workspacePackages.has(relative(this.cwd, dir))) {
+                 workspace = this.workspacesByDir.get(dir);
+                 break;
+             }

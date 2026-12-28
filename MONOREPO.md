@@ -26,7 +26,6 @@ flowchart TD
 - `packages/ui` — shared design tokens, global styles, class recipes, and React components; see the [UI package guide](packages/ui/README.md) for its public API.
 - `packages/mdx` — MDX compile pipeline: `MDX_OPTIONS` (gfm + frontmatter + sections) and the `remarkSections` plugin that groups `##` headings into `<Section>`/`<Intro>` JSX
 - `packages/og` — node-side social-card rendering kit: Inter font loading, satori/resvg `renderCardPng`, svg→png data URIs, grid background generator
-- `packages/tsconfig` — shared TypeScript presets (`base.json`, `node.json`, `web.json`)
 - `tests` — Vitest stories against public package interfaces, with fixtures in `tests/src/fixtures` and browser harnesses in `tests/src/web`.
 
 ## Web App Structure
@@ -40,7 +39,7 @@ flowchart TD
 ## TypeScript Configuration
 
 - Root [tsconfig.json](tsconfig.json) references the workspace projects; typechecking runs `tsc -b`.
-- Every project extends a strict [shared preset](packages/tsconfig/base.json), with declaration output and build metadata in `.tsbuild/`; `node.json` and `web.json` add environment types.
+- Each project extends the published [@zyplux/tsconfig](https://github.com/zyplux/zyplux/tree/main/packages/tsconfig) Node or web preset and writes declarations and build metadata to `.tsbuild/`.
 - [tsconfig.tooling.json](tsconfig.tooling.json) covers root configuration and scripts; [apps/web/tsconfig.node.json](apps/web/tsconfig.node.json) covers Vite configuration, social image plugins, and app scripts.
 
 ## Linting

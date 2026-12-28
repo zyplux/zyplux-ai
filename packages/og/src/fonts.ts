@@ -5,7 +5,8 @@ import { type SatoriOptions } from 'satori';
 
 const require = createRequire(import.meta.url);
 const interFilesDir = path.join(path.dirname(require.resolve('@fontsource/inter/package.json')), 'files');
-const readInterWeight = (weight: number) => readFileSync(path.join(interFilesDir, `inter-latin-${weight}-normal.woff`));
+const readInterWeight = (weight: number) =>
+  readFileSync(path.join(interFilesDir, `inter-latin-${weight}-normal.woff2`));
 
 const FONT_WEIGHT_MEDIUM = 500;
 const FONT_WEIGHT_SEMIBOLD = 600;

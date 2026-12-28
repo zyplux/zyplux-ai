@@ -33,7 +33,7 @@
   "devDependencies": {
     "@types/react": "catalog:",
     "@types/react-dom": "catalog:",
-    "@zyplux/tsconfig": "workspace:*",
+    "@zyplux/tsconfig": "catalog:",
     "lucide-react": "catalog:",
     "motion": "catalog:",
     "react": "catalog:",
