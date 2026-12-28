@@ -20,6 +20,7 @@ jobs:
         with:
           fetch-depth: 0
       - uses: zyplux/zyplux/apps/action-setup-pm@setup-pm-v1
+      - run: uv run --no-sync cerberus --smoke
       - run: pnpm --filter @zyplux/web run deploy --dry-run
       - run: pnpm run lint:workflows
       - run: pnpm run knip

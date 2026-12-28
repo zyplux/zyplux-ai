@@ -16,7 +16,7 @@
   "devDependencies": {
     "@mdx-js/mdx": "catalog:",
     "@types/mdast": "catalog:",
-    "@zyplux/tsconfig": "workspace:*",
+    "@zyplux/tsconfig": "catalog:",
     "mdast-util-mdx-jsx": "catalog:",
     "unified": "catalog:"
   }

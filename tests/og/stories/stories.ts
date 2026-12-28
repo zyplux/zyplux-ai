@@ -1,4 +1,4 @@
-import { gridDataUri, pngDataUri, renderCardPng } from '@zyplux/og';
+import * as og from '@zyplux/og';
 import { createElement } from 'react';
 import { expect } from 'vitest';
 import { test as base } from 'vitest';
@@ -26,7 +26,7 @@ const expectPngDataUri = (uri: string, width: number) => {
   expectPng(Uint8Array.fromBase64(uri.slice(PNG_DATA_URI_PREFIX.length)), width);
 };
 
-const app = {
+const helpers = {
   CARD_HEIGHT,
   CARD_WIDTH,
   createElement,
@@ -34,15 +34,12 @@ const app = {
   expectPngDataUri,
   GRID_HEIGHT,
   GRID_WIDTH,
-  gridDataUri,
-  pngDataUri,
-  renderCardPng,
   TINY_SVG_SIZE,
 };
 
-export const it = base.extend<{ app: typeof app }>({
+export const it = base.extend<{ app: typeof helpers & typeof og }>({
   app: async ({}, provide) => {
-    await provide(app);
+    await provide({ ...og, ...helpers });
   },
 });
 export { describe } from 'vitest';
