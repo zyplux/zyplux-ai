@@ -9,3 +9,11 @@
 ### og1.2.1 encodes an svg as a png data uri
 
 ### og1.2.2 draws the background grid at the requested size
+
+## og1.3 sharing the website
+
+### og1.3.1 the deployed share image matches the local preview
+
+**Feature** — A link to the site should display the same image that the author previewed locally.
+
+**Test** — Fetch the preview from Vite, verify the PNG format and width, then compare it byte for byte with the image written by a production build.

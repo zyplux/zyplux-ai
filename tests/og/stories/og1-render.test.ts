@@ -19,3 +19,9 @@ describe('data uri helpers', () => {
     app.expectPngDataUri(uri, app.GRID_WIDTH);
   });
 });
+
+describe('share image', () => {
+  it('og1.3.1 the deployed share image matches the local preview', async ({ app }) => {
+    await app.expectShareImage();
+  });
+});

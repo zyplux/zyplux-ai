@@ -60,3 +60,6 @@ __pycache__
 
 # local reference repositories (just clone)
 reference_clones/
+
+# local skills installed from skills-lock.json
+/.agents/skills/

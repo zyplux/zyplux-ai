@@ -74,6 +74,10 @@ clean *flags:
 
 # CUSTOM
 
+# Refresh every skill in skills-lock.json from its upstream source.
+bump-skills:
+    pnpm run skills:refresh
+
 alias d := dev
 alias b := build
 

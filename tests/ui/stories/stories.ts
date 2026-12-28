@@ -1,3 +1,5 @@
+import '@/web/happydom';
+
 import { test as base } from 'vitest';
 
 import { app } from './fixtures';
